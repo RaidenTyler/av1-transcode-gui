@@ -1,0 +1,35 @@
+# OS/editor
+.DS_Store
+Thumbs.db
+*.swp
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+.env
+.pytest_cache/
+*.egg-info/
+
+# Frontend
+node_modules/
+dist/
+frontend/node_modules/
+frontend/dist/
+
+# App/runtime artifacts
+runs/
+logs/
+*.tmp
+*.temp
+.playwright-cli/
+output/
+
+# Media fixtures: keep tiny curated fixtures explicit later
+*.mp4
+*.mkv
+*.wmv
+*.mov
+*.avi
+!tests/fixtures/**/*.mp4
+!tests/fixtures/**/*.mkv

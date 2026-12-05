@@ -1,0 +1,12 @@
+[Unit]
+Description=Media Transcode GUI - analysis worker
+After=default.target
+
+[Service]
+WorkingDirectory=%h/media-transcode-gui
+Environment=PYTHONPATH=%h/media-transcode-gui/src
+ExecStart=%h/media-transcode-gui/.venv/bin/python -m media_transcode_gui.analysis_worker
+Restart=on-failure
+
+[Install]
+WantedBy=default.target

@@ -1,0 +1,27 @@
+[build-system]
+requires = ["setuptools>=69"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "media-transcode-gui"
+version = "0.1.0"
+description = "Local scan-first AV1/NVENC batch transcoder with a web GUI and CLI."
+requires-python = ">=3.11"
+readme = "README.md"
+dependencies = []
+
+[project.optional-dependencies]
+api = [
+  "fastapi>=0.133",
+  "httpx2>=0.1",
+  "uvicorn>=0.40",
+]
+
+[project.scripts]
+media-transcode = "media_transcode_gui.cli:main"
+media-transcode-dev = "media_transcode_gui.dev:main"
+media-transcode-worker = "media_transcode_gui.worker:main"
+media-transcode-analysis-worker = "media_transcode_gui.analysis_worker:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
